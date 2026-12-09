@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mukesh Babu — digital builder</title>
+  <desc id="desc">An original graphite and champagne-gold futuristic heads-up display with the name Mukesh Babu and the words Web, AI and Open Source.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090B0F"/>
+      <stop offset=".52" stop-color="#17191D"/>
+      <stop offset="1" stop-color="#080A0D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A7047"/>
+      <stop offset=".48" stop-color="#F0D9A6"/>
+      <stop offset="1" stop-color="#9C8050"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#B99A62" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#B99A62" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#B99A62" stroke-opacity=".09" stroke-width=".7"/>
+      <circle cx="1" cy="1" r="1" fill="#D9BD86" fill-opacity=".24"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="17" fill="url(#grid)" stroke="#B99A62" stroke-opacity=".48"/>
+  <ellipse cx="930" cy="180" rx="290" ry="230" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.2" opacity=".8">
+    <path d="M28 62V28H62M1138 28h34v34M28 298v34h34M1138 332h34v-34"/>
+    <path d="M48 88h104M48 96h58M1048 88h104M1094 96h58"/>
+    <path d="M48 270h82M1070 270h82"/>
+    <path d="M48 282h38M1114 282h38"/>
+  </g>
+  <g fill="#D8C08F" font-family="monospace" font-size="9" letter-spacing="2.2" opacity=".72">
+    <text x="50" y="52">MB / PROFILE SYSTEM</text>
+    <text x="1150" y="52" text-anchor="end">EST. 2010  •  INDIA</text>
+    <text x="50" y="316">INDEPENDENT BUILDER</text>
+    <text x="1150" y="316" text-anchor="end">DESIGN / CODE / EXPLORE</text>
+  </g>
+  <g transform="translate(940 180)" fill="none" stroke="#C8A66B">
+    <circle r="112" stroke-opacity=".32" stroke-dasharray="2 7"/>
+    <circle r="91" stroke-opacity=".52" stroke-dasharray="34 8 3 8"/>
+    <circle r="68" stroke-opacity=".72"/>
+    <circle r="45" stroke-opacity=".35" stroke-dasharray="3 6"/>
+    <path d="M-130 0H130M0-130V130" stroke-opacity=".28"/>
+    <path d="M-83-83L83 83M83-83L-83 83" stroke-opacity=".2"/>
+    <path d="M0-112v-13M112 0h13M0 112v13M-112 0h-13" stroke-width="2"/>
+    <circle cx="0" cy="0" r="5" fill="#E8D3A7" stroke="none"/>
+    <circle cx="0" cy="-91" r="3" fill="#E8D3A7" stroke="none"/>
+    <circle cx="91" cy="0" r="3" fill="#E8D3A7" stroke="none"/>
+  </g>
+  <g fill="none" stroke="#B99A62" stroke-opacity=".55">
+    <path d="M790 180h30l18-18h30"/>
+    <path d="M790 196h42l12 12h24"/>
+    <path d="M1050 180h40l16-16h38"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="100" y="151" fill="#E9D7B2" font-size="14" letter-spacing="5">HELLO, I'M</text>
+    <text x="96" y="216" fill="#F3E8D2" font-size="61" font-weight="700" letter-spacing="1.5">MUKESH BABU</text>
+    <rect x="100" y="239" width="470" height="2" fill="url(#gold)"/>
+    <text x="101" y="270" fill="#D8C08F" font-size="17" letter-spacing="5">WEB  •  AI  •  OPEN SOURCE</text>
+  </g>
+  <g fill="#D8C08F" font-family="monospace" font-size="9" letter-spacing="1.4" opacity=".7">
+    <text x="100" y="294">LEARN WITH INTENT</text>
+    <text x="270" y="294">BUILD WITH PURPOSE</text>
+    <text x="470" y="294">IMPROVE EVERY DAY</text>
+  </g>
+  <g stroke="#D8C08F" stroke-opacity=".45" fill="none">
+    <path d="M100 306h125m12 0h160m12 0h120"/>
+    <path d="M100 111h120m-120 7h70"/>
+  </g>
+</svg>
