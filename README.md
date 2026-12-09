@@ -1,85 +1,65 @@
-# 👋 Hi, I'm Mukesh Babu M!
+<div align="center">
 
-### Building Web Applications with AI | Website Developer at Quantora Digital | Open-Source at Vruntime Labs
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:111318,55:24252B,100:9A8051&text=MUKESH%20BABU&fontColor=F3E8D0&fontSize=46&fontAlignY=48&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20EXPERIMENT&descAlignY=70&descSize=13" width="100%" alt="Mukesh Babu — Build, Learn, Experiment" />
 
-I'm a student interested in technology, AI-assisted development, and building digital projects. I enjoy exploring new ideas and learning how technology can turn concepts into useful products.
+### Student · Developer · Open-source Builder
 
-## 💫 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mukesh-babu/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mukesh._2010/)
+[![Email](https://img.shields.io/badge/Email-Contact-8A8A8A?style=flat-square&logo=gmail&logoColor=white)](mailto:mmukeshbabu.2010@gmail.com)
 
-- 🎓 ISC Class 11 Student | JEE Aspirant.
-- 💼 Website Developer & Manager at **Quantora Digital (QD)**.
-- 🚀 Founder of **Vruntime Labs**, an independent open-source initiative.
-- 💻 Exploring AI-assisted web development and digital product creation.
-- 🔍 Interested in technology, web applications, and practical AI tools.
-- 📚 Continuously learning, experimenting, and exploring new ideas.
-
-**My approach:** Explore. Experiment. Build. Repeat.
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## About
 
-### 1. PhantomX OS
-An open-source project exploring operating-system concepts.
+I'm Mukesh Babu, an ISC Class 11 student and JEE aspirant interested in software, web technologies, and practical applications of AI.
 
-🔗 [View Repository](https://github.com/vruntime-labs/phantomx-os)
+I enjoy exploring ideas, learning how systems work, and turning concepts into useful digital projects.
 
-### 2. Oqerun Store
-A digital product and store-related project.
+**Current approach:** Learn deeply. Build thoughtfully. Improve continuously.
 
-🔗 [View Repository](https://github.com/vruntime-labs/oqerun-store)
+## What I'm exploring
 
-### 3. Vruntime Ink Theme
-A theme project developed under Vruntime Labs.
+- Web application development and modern frontend experiences
+- AI-assisted development and practical AI tools
+- Product thinking, interface design, and user experience
+- Open-source software and experimental projects
 
-🔗 [View Repository](https://github.com/vruntime-labs/vruntime-ink-theme)
+## Selected projects
 
----
+| Project | What it is |
+| --- | --- |
+| [PhantomX OS](https://github.com/vruntime-labs/phantomx-os) | A browser-based cyberdeck launcher with an OS-inspired interface. |
+| [Oqerun Store](https://github.com/vruntime-labs/oqerun-store) | An app catalogue and client project; its native installation bridge is still in progress. |
+| [Vruntime Ink Theme](https://github.com/vruntime-labs/vruntime-ink-theme) | A theme project developed under Vruntime Labs. |
 
-## 🏢 Organisations
+## Organisations & work
 
-### Quantora Digital (QD)
+### Quantora Digital
 **Website Developer & Manager**
 
 Exploring website development and digital experiences.
 
 ### Vruntime Labs
-**Founder | Open-Source Initiative**
+**Founder · Independent open-source initiative**
 
-Exploring digital projects and open-source ideas.
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukesh-babu-735a1344b)
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mukesh._2010)
-
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mmukeshbabu.2010@gmail.com)
+A separate space for experimenting with digital projects and open-source ideas.
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub
 
-![](https://github-readme-stats.shion.dev/api?username=mmukeshbabu2010-dot&theme=one_dark_pro&hide_border=false&include_all_commits=false&count_private=false)
+<div align="center">
 
-![](https://streak-stats.demolab.com/?user=mmukeshbabu2010-dot&theme=one_dark_pro&hide_border=false)
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=mmukeshbabu2010-dot&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D6BD8A&text_color=C9D1D9&icon_color=D6BD8A" alt="GitHub statistics" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmukeshbabu2010-dot&layout=compact&hide_border=true&bg_color=0D1117&title_color=D6BD8A&text_color=C9D1D9" alt="Most used languages" />
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mmukeshbabu2010-dot&theme=one_dark_pro&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
----
+<div align="center">
+  
+**Explore. Experiment. Build. Repeat.**
 
-### ✍️ Random Developer Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mmukeshbabu2010-dot&icon=0&color=0" alt="Profile views"/>
-</p>
-
-<p align="center">
-  <b>Explore. Experiment. Build. Repeat.</b>
-</p>
+</div>
