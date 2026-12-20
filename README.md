@@ -67,20 +67,25 @@ A separate space for software experiments and open-source projects.
 
 <div align="center">
 
-  <img src="assets/profile-signal.svg" alt="GitHub profile statistics: repositories, followers, stars and forks" width="100%" />
+  <a href="https://github.com/mmukeshbabu2010-dot">
+    <img src="https://github-stats-extended.vercel.app/api?username=mmukeshbabu2010-dot&show_icons=true&include_all_commits=true&hide_rank=true&custom_title=Profile%20Signal&bg_color=07130F&title_color=C7F000&icon_color=76C893&text_color=D9EFBD&border_color=244B37&hide_border=true" alt="Live GitHub profile statistics" width="100%" />
+  </a>
 
-  <br>
+  <br><br>
 
-  <img src="assets/language-stack.svg" alt="Most-used programming languages across public repositories" width="100%" />
+  <a href="https://github.com/mmukeshbabu2010-dot?tab=repositories">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mmukeshbabu2010-dot&layout=compact&langs_count=8&custom_title=Language%20Stack&bg_color=07130F&title_color=C7F000&text_color=D9EFBD&border_color=244B37&hide_border=true" alt="Most-used languages from public repositories" width="100%" />
+  </a>
 
-  <br>
+  <br><br>
 
-  <img src="assets/contribution-trail.svg" alt="GitHub contribution calendar for the last year" width="100%" />
+  <a href="https://github.com/mmukeshbabu2010-dot">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmukeshbabu2010-dot&custom_title=Contribution%20Trail&bg_color=07130F&color=D9EFBD&line=C7F000&point=C7F000&area_color=163B2A&area=true&hide_border=true&radius=12" alt="GitHub contribution activity graph" width="100%" />
+  </a>
 
 </div>
 
-<sub>These panels are generated from GitHub's public API by this repository's own scheduled GitHub Actions workflow. No paid widgets, Pro previews or third-party stats image services.</sub>
-
+<sub>Dynamic cards fetch public GitHub data when requested and may use short-term caching. The contribution graph focuses on recent activity. These are data-backed embeds, not placeholder SVG files.</sub>
 ---
 
 <div align="center">
