@@ -1,6 +1,9 @@
 <div align="center">
 
-  <img src="assets/mb-hud.svg" alt="Mukesh Babu — Web, AI and Open Source" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/workbench-hero-light.svg" />
+    <img src="assets/workbench-hero-dark.svg" width="100%" alt="Mukesh Babu — Web, Software and Open Source" />
+  </picture>
 
   <p>
     <a href="https://www.linkedin.com/in/mukesh-babu/">LinkedIn</a>
@@ -12,19 +15,19 @@
     <a href="https://github.com/mmukeshbabu2010-dot">GitHub</a>
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=mmukeshbabu2010-dot&style=flat-square&color=9BCF00&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mmukeshbabu2010-dot&style=flat-square&color=C7F000&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## A little about me
+## About
 
-<img align="right" src="assets/readme-pet.svg" alt="Pip, my animated floating README companion" width="155" />
+<div align="right">
+  <img src="assets/readme-pet.svg" width="150" alt="Pip, my floating animated cyberdeck companion" />
+</div>
 
-Meet **Pip** — a tiny cyberdeck companion who floats beside my profile. The animation is an original SVG stored in this repository, so it doesn't depend on a paid widget service.
-
-I'm Mukesh Babu — an ISC student, JEE aspirant and curious builder exploring software engineering, web technologies and practical AI.
+Hey, I'm **Mukesh Babu** — an ISC student, JEE aspirant and curious builder exploring software engineering, web technologies and practical AI.
 
 I learn by making things: testing ideas, understanding how systems fit together, improving interfaces and sharing useful work through GitHub.
 
@@ -32,59 +35,69 @@ I learn by making things: testing ideas, understanding how systems fit together,
 - **Learning:** software engineering fundamentals and better development workflows
 - **Building:** useful projects with a focus on clarity, usability and iteration
 
-## What I'm working on
+<sub>Pip is my little README companion — an original animated SVG, not a paid widget.</sub>
+
+## Selected builds
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/workbench-projects-light.svg" />
+  <img src="assets/workbench-projects-dark.svg" width="100%" alt="Selected projects: JEE Tracker, Universal Admin Dashboard, RigCraft 3D, Oqerun OS, PhantomX and Oqerun Store" />
+</picture>
 
 | Project | What it is |
 | --- | --- |
-| [JEE Tracker](https://github.com/mmukeshbabu2010-dot/jee-tracker) | An offline-first study tracker with a Next.js web app and a standalone mini app. |
-| [Universal Admin Dashboard](https://github.com/mmukeshbabu2010-dot/Admin-dashboard) | A reusable dashboard and server-side integration foundation for independently owned websites and apps. |
-| [RigCraft 3D](https://github.com/mmukeshbabu2010-dot/rigcraft-3d) | A browser-based 3D PC configurator with a sample catalogue and compatibility checks. |
-| [Oqerun OS](https://github.com/vruntime-labs/oqerun-os) | A browser-native, OS-style project with a cloud backend. |
-| [PhantomX OS](https://github.com/vruntime-labs/phantomx-os) | A browser-based cyberdeck launcher. |
-| [Oqerun Store](https://github.com/vruntime-labs/oqerun-store) | An app catalogue and client; its native installation bridge is still in progress. |
+| [JEE Tracker](https://github.com/mmukeshbabu2010-dot/jee-tracker) | Study progress and planning app. |
+| [Universal Admin Dashboard](https://github.com/mmukeshbabu2010-dot/Admin-dashboard) | Reusable dashboard core for independently owned websites and apps. |
+| [RigCraft 3D](https://github.com/mmukeshbabu2010-dot/rigcraft-3d) | Browser-based 3D PC configurator with catalogue compatibility checks. |
+| [Oqerun OS](https://github.com/vruntime-labs/oqerun-os) | Browser-native OS-style project with a cloud backend. |
+| [PhantomX](https://github.com/vruntime-labs/phantomx-os) | Browser-based cyberdeck launcher. |
+| [Oqerun Store](https://github.com/vruntime-labs/oqerun-store) | App catalogue and client; native installation bridge is in progress. |
 
 <details>
-  <summary><strong>More projects and experiments</strong></summary>
+  <summary><strong>More projects & experiments</strong></summary>
 
-  - [Vruntime Ink Theme](https://github.com/vruntime-labs/vruntime-ink-theme) — an open-source theme project.
-  - [Footsteps to Electricity](https://github.com/mmukeshbabu2010-dot/Footsteps-to-electricity) — an energy-harvesting prototype.
-  - [Ohms Laws of Circuits](https://github.com/mmukeshbabu2010-dot/Ohms-Laws-of-circuits) — an educational electronics project.
+  - [Vruntime Ink Theme](https://github.com/vruntime-labs/vruntime-ink-theme) — open-source theme project.
+  - [Footsteps to Electricity](https://github.com/mmukeshbabu2010-dot/Footsteps-to-electricity) — energy-harvesting prototype.
+  - [Ohms Laws of Circuits](https://github.com/mmukeshbabu2010-dot/Ohms-Laws-of-circuits) — educational electronics project.
   - [Rust Blender MCP fork](https://github.com/mmukeshbabu2010-dot/rust-blender-mcp) — a fork I explore and study.
 
 </details>
 
+## Toolkit
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/workbench-stack-light.svg" />
+  <img src="assets/workbench-stack-dark.svg" width="100%" alt="Technologies and areas I explore: TypeScript, JavaScript, HTML, CSS, Python, PL/pgSQL and Java" />
+</picture>
+
 ## Communities & initiatives
 
-**Quantora Digital** — Website Developer & Manager  
-A separate digital initiative where I explore website development and digital experiences.
+| Initiative | My role |
+| --- | --- |
+| **Quantora Digital** | Website Developer & Manager — exploring website development and digital experiences. |
+| **Vruntime Labs** | Founder — an independent open-source initiative for software experiments. |
 
-**Vruntime Labs** — Founder · Independent open-source initiative  
-A separate space for software experiments and open-source projects.
-
-*Quantora Digital and Vruntime Labs are independent of one another.*
+<sub>Quantora Digital and Vruntime Labs are separate initiatives.</sub>
 
 ## GitHub activity
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mmukeshbabu2010-dot">
-        <img src="https://github-stats-extended.vercel.app/api?username=mmukeshbabu2010-dot&show_icons=true&hide_rank=true&hide_title=false&custom_title=Profile%20Signal&card_width=420&bg_color=07130F&title_color=C7F000&icon_color=76C893&text_color=D9EFBD&border_color=244B37&hide_border=true" alt="GitHub profile statistics" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mmukeshbabu2010-dot?tab=repositories">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mmukeshbabu2010-dot&layout=compact&langs_count=5&card_width=420&custom_title=Language%20Stack&bg_color=07130F&title_color=C7F000&text_color=D9EFBD&border_color=244B37&hide_border=true" alt="Most-used programming languages" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <a href="https://github.com/mmukeshbabu2010-dot">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmukeshbabu2010-dot&custom_title=Contribution%20Trail&bg_color=07130F&color=D9EFBD&line=C7F000&point=C7F000&area_color=163B2A&area=true&hide_border=true&radius=8&height=170" alt="Recent GitHub contribution activity" width="100%" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=mmukeshbabu2010-dot&show_icons=true&hide_rank=true&custom_title=Profile%20Signal&bg_color=F4F8EF&title_color=456B35&icon_color=6B9B45&text_color=405548&border_color=C9D8C2&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api?username=mmukeshbabu2010-dot&show_icons=true&hide_rank=true&custom_title=Profile%20Signal&bg_color=07130F&title_color=C7F000&icon_color=76C893&text_color=D9EFBD&border_color=244B37&hide_border=true" width="100%" alt="GitHub profile statistics" />
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mmukeshbabu2010-dot&layout=compact&langs_count=6&custom_title=Language%20Stack&bg_color=F4F8EF&title_color=456B35&text_color=405548&border_color=C9D8C2&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mmukeshbabu2010-dot&layout=compact&langs_count=6&custom_title=Language%20Stack&bg_color=07130F&title_color=C7F000&text_color=D9EFBD&border_color=244B37&hide_border=true" width="100%" alt="Most-used languages across public repositories" />
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmukeshbabu2010-dot&custom_title=Contribution%20Trail&bg_color=F4F8EF&color=405548&line=6B9B45&point=456B35&area_color=DCE9D2&area=true&hide_border=true&radius=8&height=170" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmukeshbabu2010-dot&custom_title=Contribution%20Trail&bg_color=07130F&color=D9EFBD&line=C7F000&point=C7F000&area_color=163B2A&area=true&hide_border=true&radius=8&height=170" width="100%" alt="GitHub contribution activity graph" />
+  </picture>
 </div>
+
 ---
 
 <div align="center">
