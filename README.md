@@ -1,47 +1,94 @@
 <div align="center">
+
   <img src="assets/mb-hud.svg" alt="Mukesh Babu — Web, AI and Open Source" width="100%" />
+
   <p>
     <a href="https://www.linkedin.com/in/mukesh-babu/">LinkedIn</a>
     &nbsp;·&nbsp;
     <a href="https://www.instagram.com/mukesh._2010/">Instagram</a>
     &nbsp;·&nbsp;
     <a href="mailto:mmukeshbabu.2010@gmail.com">Email</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/mmukeshbabu2010-dot">GitHub</a>
   </p>
+
+  <img src="https://komarev.com/ghpvc/?username=mmukeshbabu2010-dot&style=flat-square&color=9BCF00&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
 ---
 
-### About
+## A little about me
 
-I'm a student and developer interested in web technologies, AI, and building useful digital experiences. I enjoy understanding how things work, experimenting with ideas, and learning by building.
+I'm Mukesh Babu — an ISC student, JEE aspirant and curious builder exploring software engineering, web technologies and practical AI.
 
-### Areas I explore
+I learn by making things: testing ideas, understanding how systems fit together, improving interfaces and sharing useful work through GitHub.
 
-- Web application development
-- AI-assisted development and practical AI tools
-- Interface design and user experience
-- Open-source projects and product experimentation
+- **Exploring:** web development, AI tools, product thinking and open source
+- **Learning:** software engineering fundamentals and better development workflows
+- **Building:** useful projects with a focus on clarity, usability and iteration
 
-### Selected work
+## What I'm working on
 
-| Project | Focus |
+| Project | What it is |
 | --- | --- |
-| [PhantomX OS](https://github.com/vruntime-labs/phantomx-os) | Browser-based cyberdeck launcher |
-| [Oqerun Store](https://github.com/vruntime-labs/oqerun-store) | App catalogue and client; native installation bridge in progress |
-| [Vruntime Ink Theme](https://github.com/vruntime-labs/vruntime-ink-theme) | Theme project |
+| [JEE Tracker](https://github.com/mmukeshbabu2010-dot/jee-tracker) | An offline-first study tracker with a Next.js web app and a standalone mini app. |
+| [Universal Admin Dashboard](https://github.com/mmukeshbabu2010-dot/Admin-dashboard) | A reusable dashboard and server-side integration foundation for independently owned websites and apps. |
+| [RigCraft 3D](https://github.com/mmukeshbabu2010-dot/rigcraft-3d) | A browser-based 3D PC configurator with a sample catalogue and compatibility checks. |
+| [Oqerun OS](https://github.com/vruntime-labs/oqerun-os) | A browser-native, OS-style project with a cloud backend. |
+| [PhantomX OS](https://github.com/vruntime-labs/phantomx-os) | A browser-based cyberdeck launcher. |
+| [Oqerun Store](https://github.com/vruntime-labs/oqerun-store) | An app catalogue and client; its native installation bridge is still in progress. |
 
-### Organisations
+<details>
+  <summary><strong>More projects and experiments</strong></summary>
 
-**Quantora Digital** — Website Developer & Manager
+  - [Vruntime Ink Theme](https://github.com/vruntime-labs/vruntime-ink-theme) — an open-source theme project.
+  - [Footsteps to Electricity](https://github.com/mmukeshbabu2010-dot/Footsteps-to-electricity) — an energy-harvesting prototype.
+  - [Ohms Laws of Circuits](https://github.com/mmukeshbabu2010-dot/Ohms-Laws-of-circuits) — an educational electronics project.
+  - [Rust Blender MCP fork](https://github.com/mmukeshbabu2010-dot/rust-blender-mcp) — a fork I explore and study.
 
-Exploring website development and digital experiences.
+</details>
 
-**Vruntime Labs** — Founder, independent open-source initiative
+## Communities & initiatives
 
-A separate space for experimenting with digital projects and open-source ideas.
+**Quantora Digital** — Website Developer & Manager  
+A separate digital initiative where I explore website development and digital experiences.
+
+**Vruntime Labs** — Founder · Independent open-source initiative  
+A separate space for software experiments and open-source projects.
+
+*Quantora Digital and Vruntime Labs are independent of one another.*
+
+## GitHub activity
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stats?username=mmukeshbabu2010-dot&theme=matrix">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mmukeshbabu2010-dot&theme=forest">
+    <img src="https://www.gitskins.com/api/section/stats?username=mmukeshbabu2010-dot&theme=matrix" alt="Live GitHub statistics" width="100%">
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stack?username=mmukeshbabu2010-dot&theme=matrix">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mmukeshbabu2010-dot&theme=forest">
+    <img src="https://www.gitskins.com/api/section/stack?username=mmukeshbabu2010-dot&theme=matrix" alt="Languages and technology stack" width="100%">
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=matrix&style=snake">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=forest&style=snake">
+    <img src="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=matrix&style=snake" alt="GitHub contribution activity visualisation" width="100%">
+  </picture>
+
+</div>
 
 ---
 
 <div align="center">
-  <sub>Explore thoughtfully · Experiment often · Build continuously</sub>
+
+  **Curious by default. Learning in public. Building one iteration at a time.**
+
+  <sub>Thanks for stopping by — feel free to explore the repositories.</sub>
+
 </div>
