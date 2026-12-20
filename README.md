@@ -81,6 +81,8 @@ A separate space for software experiments and open-source projects.
     <img src="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=matrix&style=snake" alt="GitHub contribution activity visualisation" width="100%">
   </picture>
 
+  <sub>Live profile visuals powered by <a href="https://www.gitskins.com/">GitSkins</a>.</sub>
+
 </div>
 
 ---
