@@ -20,6 +20,10 @@
 
 ## A little about me
 
+<img align="right" src="assets/readme-pet.svg" alt="Pip, my animated floating README companion" width="155" />
+
+Meet **Pip** — a tiny cyberdeck companion who floats beside my profile. The animation is an original SVG stored in this repository, so it doesn't depend on a paid widget service.
+
 I'm Mukesh Babu — an ISC student, JEE aspirant and curious builder exploring software engineering, web technologies and practical AI.
 
 I learn by making things: testing ideas, understanding how systems fit together, improving interfaces and sharing useful work through GitHub.
@@ -59,31 +63,9 @@ A separate space for software experiments and open-source projects.
 
 *Quantora Digital and Vruntime Labs are independent of one another.*
 
-## GitHub activity
+## A little extra personality
 
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stats?username=mmukeshbabu2010-dot&theme=matrix">
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mmukeshbabu2010-dot&theme=forest">
-    <img src="https://www.gitskins.com/api/section/stats?username=mmukeshbabu2010-dot&theme=matrix" alt="Live GitHub statistics" width="100%">
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stack?username=mmukeshbabu2010-dot&theme=matrix">
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mmukeshbabu2010-dot&theme=forest">
-    <img src="https://www.gitskins.com/api/section/stack?username=mmukeshbabu2010-dot&theme=matrix" alt="Languages and technology stack" width="100%">
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=matrix&style=snake">
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=forest&style=snake">
-    <img src="https://www.gitskins.com/api/section/heatmap?username=mmukeshbabu2010-dot&theme=matrix&style=snake" alt="GitHub contribution activity visualisation" width="100%">
-  </picture>
-
-  <sub>Live profile visuals powered by <a href="https://www.gitskins.com/">GitSkins</a>.</sub>
-
-</div>
+Pip is part of the profile itself — no GitSkins Pro preview cards or third-party stats embeds. The README focuses on my work, projects and a small animated companion.
 
 ---
 
