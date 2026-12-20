@@ -63,9 +63,23 @@ A separate space for software experiments and open-source projects.
 
 *Quantora Digital and Vruntime Labs are independent of one another.*
 
-## A little extra personality
+## GitHub activity
 
-Pip is part of the profile itself — no GitSkins Pro preview cards or third-party stats embeds. The README focuses on my work, projects and a small animated companion.
+<div align="center">
+
+  <img src="assets/profile-signal.svg" alt="GitHub profile statistics: repositories, followers, stars and forks" width="100%" />
+
+  <br>
+
+  <img src="assets/language-stack.svg" alt="Most-used programming languages across public repositories" width="100%" />
+
+  <br>
+
+  <img src="assets/contribution-trail.svg" alt="GitHub contribution calendar for the last year" width="100%" />
+
+</div>
+
+<sub>These panels are generated from GitHub's public API by this repository's own scheduled GitHub Actions workflow. No paid widgets, Pro previews or third-party stats image services.</sub>
 
 ---
 
